@@ -1,0 +1,15 @@
+/* Standalone replacement stylesheet for the academic website. */
+html {scroll-behavior:smooth;}
+body {font-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:1.55;color:#222;background:#fff;margin:24px 20px;}
+a {color:#1772b4;text-decoration:none;} a:hover,a:focus {color:#d0781d;text-decoration:underline;}
+h1 {font-size:32px;font-weight:400;text-align:center;line-height:1.15;margin-top:12px;}
+h2 {font-size:23px;font-weight:500;display:inline;margin:0;line-height:1.35;scroll-margin-top:18px;}
+p {margin:0.75em 0;} ul {padding-left:30px;margin:0.3em 0 1em;} li {margin:0.3em 0;}
+.section-links {display:flex;flex-wrap:wrap;justify-content:center;column-gap:17px;row-gap:5px;margin:14px 0 6px;font-size:14px;}
+.news-list {list-style:none;padding-left:10px;} .news-date {display:inline-block;min-width:85px;font-weight:600;}
+.paper {display:grid;grid-template-columns:30px minmax(0,1fr);gap:4px;margin:0 10px 19px;line-height:1.55;} .paper small {color:#666;padding-top:3px;}
+papertitle {display:inline;font-weight:700;} .paper-summary {display:block;margin-top:5px;}
+.date {color:#555;font-size:14px;} .subrole {color:#333;}
+.meta {font-size:15px;} .experience-list {margin-bottom:0;}
+img {max-width:100%;} 
+@media(max-width:600px) {body {margin:12px 8px;font-size:14px;} h1 {font-size:27px;} h2 {font-size:21px;} .paper {grid-template-columns:22px minmax(0,1fr);margin-left:4px;margin-right:4px;} .section-links {gap:7px 12px;} td[style*="width:65%"] {width:100% !important;display:block;box-sizing:border-box;} td[style*="max-width:30%"] {display:block;margin:0 auto;width:160px !important;max-width:55% !important;padding:10px 0 !important;text-align:center;} }
